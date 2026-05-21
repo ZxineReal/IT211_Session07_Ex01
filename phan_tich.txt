@@ -1,0 +1,1 @@
+Việc chèn code tính thời gian thủ công vi phạm nguyên tắc Single Responsibility Principle - Một lớp chỉ có một lý do để thay đổi.
